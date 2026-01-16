@@ -1,0 +1,81 @@
+Subject,Topic,TimeSpent,QuizScore
+DBMS,Transactions,114,70
+ML,Linear Regression,45,59
+ML,Overfitting,58,64
+OS,Memory,61,79
+DBMS,SQL,56,68
+OS,Deadlocks,76,76
+OS,Memory,110,54
+DBMS,Transactions,98,73
+DBMS,Normalization,35,42
+OS,CPU Scheduling,63,52
+OS,CPU Scheduling,38,52
+OS,Deadlocks,72,48
+DBMS,Transactions,43,78
+OS,CPU Scheduling,52,75
+ML,Overfitting,50,61
+ML,Linear Regression,118,56
+OS,Deadlocks,61,59
+ML,Linear Regression,46,89
+ML,Overfitting,98,46
+OS,Memory,48,71
+ML,Metrics,109,91
+ML,Overfitting,61,73
+DBMS,Transactions,60,46
+OS,Memory,104,67
+OS,CPU Scheduling,80,68
+DBMS,Transactions,30,91
+ML,Overfitting,73,61
+ML,Linear Regression,55,84
+DBMS,SQL,118,67
+ML,Metrics,114,46
+ML,Metrics,94,48
+OS,Deadlocks,47,71
+OS,Deadlocks,70,95
+DBMS,Normalization,51,88
+ML,Metrics,72,68
+ML,Linear Regression,95,73
+DBMS,Transactions,120,95
+ML,Overfitting,79,87
+OS,Deadlocks,108,91
+DBMS,Normalization,90,77
+ML,Overfitting,119,92
+ML,Overfitting,50,83
+OS,Deadlocks,49,64
+ML,Linear Regression,77,50
+OS,CPU Scheduling,117,69
+OS,Deadlocks,79,78
+OS,Memory,42,92
+OS,Memory,34,61
+OS,Memory,103,56
+OS,CPU Scheduling,58,94
+ML,Linear Regression,62,40
+ML,Linear Regression,77,61
+ML,Metrics,88,66
+ML,Overfitting,109,41
+ML,Linear Regression,51,48
+DBMS,SQL,109,73
+OS,Memory,96,54
+ML,Overfitting,118,87
+DBMS,Transactions,74,56
+DBMS,Normalization,96,81
+OS,Memory,85,78
+ML,Linear Regression,51,76
+ML,Metrics,77,88
+ML,Overfitting,95,54
+ML,Linear Regression,111,45
+ML,Overfitting,30,53
+DBMS,SQL,75,69
+OS,Deadlocks,42,40
+OS,Memory,43,89
+DBMS,Transactions,79,45
+ML,Linear Regression,45,42
+DBMS,SQL,89,76
+ML,Linear Regression,98,50
+DBMS,SQL,101,66
+OS,CPU Scheduling,74,53
+ML,Overfitting,119,40
+DBMS,Transactions,58,44
+OS,Deadlocks,105,53
+DBMS,Normalization,61,50
+DBMS,Transactions,87,84
